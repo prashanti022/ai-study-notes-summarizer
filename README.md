@@ -23,4 +23,4 @@ The user provides study notes as input, and the AI processes the content to extr
 This tool is useful for students who want to quickly revise topics without reading long paragraphs.
 
 ### 🔗 Demo
-(Add your AI Studio link here)
+https://share.google/FZp5mScOLQVKltcMM
